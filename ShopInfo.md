@@ -36,7 +36,7 @@ It is important to know that JSON config files are loaded **alphabetically**, so
 
 As you can see, the ShopInfo JSON files all contain an array, denoted by the initial opening `[` and final `]`.
 
-The array contains ShopInfo objects, their data contained within the `{`curly braces`}`, and separated objects by `,`.
+The array contains ShopInfo objects, their data contained within the `{`curly braces`}`, and objects are separated by `,`.
 
 The fields and values inside the ShopInfo object contain all the data:
 
