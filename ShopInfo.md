@@ -6,9 +6,9 @@ Modders can isolate their mods by creating new JSON config files in `NieRAutomat
 
 It is important to know that JSON config files are loaded **alphabetically**, so multiple files making changes to the same shop, will be added in that order. E.g. you have 3 shop files; `a_shop.json`, `b_shop.json` & `c_shop.json`. All three files declare an item to be added to shop `shop_Supermarket` state 0. These 3 items will appear in the shop according to the order of the shop files; `a_shop.json`'s item first, `b_shop.json`'s second, etc.
 
-<h3 align='center'>
-  :fire: ShopInfo files are hot-reloaded for your convenience every time you open a shop in-game.
-</h3>
+<p align='center'>
+  :fire: ShopInfo files are hot-reloaded for your convenience every time you open a shop in-game. :fire:
+</p>
 
 ## ShopInfo JSON File Format
 ```json
