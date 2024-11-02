@@ -29,7 +29,7 @@ The array contains Behavior objects, their data contained within the `{`curly br
 
 The fields and values inside the Behaviour object contain all the data:
 * `object_id` is a 5 digit hexadecimal string, referencing the filename of the model entity this behavior maps to. The first digit prefix is mapped from filename prefix (see [the mapping table](https://github.com/WoefulWolf/wax/wiki/Filename-Prefix-to-Object-Id-Prefix)). The `object_id` string also supports `*` wildcards for mapping multiple `object_id`s to the same Behavior using a single object. Wildcard `object_id`s always have the lowest priority when being loaded.
-* `behavior` is a string, selecting the behavior for the given model entity matching this object. It has to match an existing behavior from the list.
+* `behavior` is a string, selecting the behavior for the given model entity matching this object. It has to match an existing behavior from the [behaviors list](#behaviors-list).
 * `group_id` is a signed 32-bit integer, which current use isn't exactly known. For most cases I recommend just copying the `group_id` of another model entity with the same behavior in `base.json`.
 
 **I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/behaviors/` for an example config of every model entity behavior in the game.**
