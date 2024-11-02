@@ -37,11 +37,11 @@ The fields and values inside the Accessory object contain all the data:
 * `mesh_names_2b` is an array of string values, containing the names of meshes, from the model data, that should be visible when the accessory is equipped by 2B.
 * `mesh_names_9s` is an array of string values, containing the names of meshes, from the model data, that should be visible when the accessory is equipped by 9S.
 * `mesh_names_a2` is an array of string values, containing the names of meshes, from the model data, that should be visible when the accessory is equipped by A2.
-* `effects` is an array of either string or object values. These effects are applied to the character whilst the accessory is equipped. For more information on effects, see the [effects](#effects) section below.
+* `effects` is an array of either string or object values. These effects are applied to the character whilst the accessory is equipped. For more information on effects, see the [effects list](#effects-list) section below.
 
 **I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/accessories/` for an example config of every accessory in the game.**
 
-## Effects
+## Effects List
 
 ### HideEyemask
 ```json
