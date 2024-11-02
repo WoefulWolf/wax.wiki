@@ -12,7 +12,7 @@ It is important to know that JSON config files are loaded alphabetically, from t
   :fire: Behaviour files are hot-reloaded for your convenience, however changes can only be seen after entities are reloaded, which in most instances requires reloading a save or returning to the main menu. :fire:
 </p>
 
-## Behaviour JSON Format
+## Behavior JSON Format
 ```json
 [
   {
