@@ -7,6 +7,7 @@
 | ef  | 5  |
 | es  | 6  |
 | it  | 7  |
+| sc  | 9  |
 | um  | a  |
 | bg  | c  |
 | bh  | e  |
