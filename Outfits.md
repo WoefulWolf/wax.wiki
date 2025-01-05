@@ -91,7 +91,7 @@ It is important to know that JSON config files are loaded alphabetically, from t
   * `outfit_name` is a string value, storing the name of the outfit for easy reference, this does not change anything in-game and is only included for conveniently identifying this outfit.
   * `meshes` is an array of string values, containing the names of meshes that are visible at normal game states when this outfit is equipped.
   * `prologue_meshes` is an array of string values, containing the names of meshes that are visible in prologue when 9S is in his heavily damaged state.
-  * `prologue_meshes` is an array of string values, containing the names of meshes that are visible in when 9S is full of holes (I legit can't find the actual point in the game where this state is used, but it exists in the files).
+  * `holy_meshes` is an array of string values, containing the names of meshes that are visible in when 9S is full of holes (I legit can't find the actual point in the game where this state is used, but it exists in the files).
   * `no_right_meshes` is an array of string values, containing the names of meshes that are visible when 9S loses his right arm.
   * `tower_meshes` is an array of string values, containing the names of meshes that are visible when 9S is in the tower and "acquires" a certain hand.
   * `self_destruct_show_meshes` is an array of string values, containing the names of meshes that are visible when 9S is in the "self-destruct" state.
