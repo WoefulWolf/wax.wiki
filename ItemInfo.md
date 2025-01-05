@@ -31,12 +31,7 @@ It is important to know that JSON config files are loaded alphabetically, from t
   }
 ]
 ```
-As you can see, the ItemInfo JSON files all contain an array, denoted by the initial opening `[` and final `]`.
-
-The array contains ItemInfo objects, their data contained within the `{`curly braces`}`, and objects are separated by `,`.
-
-The fields and values inside the ItemInfo object contain all the data:
-* `unique_id` is an unsigned 32-bit integer used throughout the game to identify the item, make sure to make it something unique.
+* `unique_id` is a signed 32-bit integer used throughout the game to identify the item, make sure to make it something unique.
 * `obj_id` is a string value, storing the underlying object used for the item. For pretty much all items besides weapons, this should be set to `it0000`.
 * `max_num` is an unsigned 32-bit integer used to limit the maximum number of this item may be held in the player inventory at any given time.
 * `name` is a string value, storing the item's name, and primarily referenced in [ShopInfo](https://github.com/WoefulWolf/wax/wiki/ShopInfo) files.
