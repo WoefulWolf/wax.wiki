@@ -133,6 +133,54 @@ Whilst this accessory is equipped, the player cannot be staggered. Similar to an
 ```
 Whilst this accessory is equipped, it multiplies the movement speed of the player by the amount specified.
 
+### ShowPl2BMesh
+```json
+{
+  "ShowPl2BMesh": "MeshName"
+}
+```
+Whilst this accessory is equipped, irrespective of currently equipped outfit, the mesh in the 2B's model data, matching the specified mesh name string, will be visible.
+
+### HidePl2BMesh
+```json
+{
+  "HidePl2BMesh": "MeshName"
+}
+```
+Whilst this accessory is equipped, irrespective of currently equipped outfit, the mesh in the 2B's model data, matching the specified mesh name string, will be be hidden.
+
+### ShowPl9SMesh
+```json
+{
+  "ShowPl9SMesh": "MeshName"
+}
+```
+Same as [ShowPl2BMesh](#showpl2bmesh), but for 9S.
+
+### HidePl9SMesh
+```json
+{
+  "HidePl9SMesh": "MeshName"
+}
+```
+Same as [HidePl2BMesh](#hidepl2bmesh), but for 9S.
+
+### ShowPlA2Mesh
+```json
+{
+  "ShowPlA2Mesh": "MeshName"
+}
+```
+Same as [ShowPl2BMesh](#showpl2bmesh), but for A2.
+
+### HidePlA2Mesh
+```json
+{
+  "HidePlA2Mesh": "MeshName"
+}
+```
+Same as [HidePl2BMesh](#hidepl2bmesh), but for A2.
+
 ### ShowPl2BOutfitMesh
 ```json
 {
