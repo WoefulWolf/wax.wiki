@@ -17,7 +17,7 @@ It is important to know that JSON config files are loaded alphabetically, from t
     "item_name": "",
     "item_id": 0,
     "accessory_id": 0,
-    "object_id": "",
+    "filename": "",
     "mesh_names_2b": [],
     "mesh_names_9s": [],
     "mesh_names_a2": [],
@@ -25,15 +25,11 @@ It is important to know that JSON config files are loaded alphabetically, from t
   }
 ]
 ```
-As you can see, the Accessory JSON files all contain an array, denoted by the initial opening `[` and final `]`.
-
-The array contains Accessory objects, their data contained within the `{`curly braces`}`, and objects are separated by `,`.
-
 The fields and values inside the Accessory object contain all the data:
 * `item_name` is a string value, storing the name of the accessory for easy reference, this does not change anything in-game and is only included for conveniently identifying this accessory.
 * `item_id` is an unsigned 32-bit integer storing the item as to which this accessory object references to, this should match the `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo).
 * `accessory_id` is an unsigned 32-bit integer used to uniquely identify this accessory. Keep it unique!
-* `object_id` is a 5 digit hexadecimal string, referencing the filename of the accessory model data to load. Accessory files start with the prefix `et` which should be converted to prefix `4` for this `object_id` string. For example, the Lunar Tear model data is stored in `ete000.dat/dtt` files, and in the accessory config it is referenced with `object_id` `4e000`. The first digit prefix is mapped from filename prefix (see [the mapping table](https://github.com/WoefulWolf/wax/wiki/Filename-Prefix-to-Object-Id-Prefix)).
+* `filename` is the filename of the accessory model data to load. This can be `null` if the accessory doesn't have any model data tied to it, for example `item_uq_noGoggles` (Camouflage Goggles).
 * `mesh_names_2b` is an array of string values, containing the names of meshes, from the model data, that should be visible when the accessory is equipped by 2B.
 * `mesh_names_9s` is an array of string values, containing the names of meshes, from the model data, that should be visible when the accessory is equipped by 9S.
 * `mesh_names_a2` is an array of string values, containing the names of meshes, from the model data, that should be visible when the accessory is equipped by A2.
