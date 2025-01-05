@@ -26,13 +26,8 @@ It is important to know that JSON config files are loaded alphabetically, from t
   }
 ]
 ```
-As you can see, the Hairspray JSON files all contain an array, denoted by the initial opening `[` and final `]`.
-
-The array contains Hairspray objects, their data contained within the `{`curly braces`}`, and objects are separated by `,`.
-
-The fields and values inside the Hairspray object contain all the data:
 * `item_name` is a string value, storing the name of the hairspray for easy reference, this does not change anything in-game and is only included for conveniently identifying this hairspray.
-* `item_id` is an unsigned 32-bit integer storing the item as to which this hairspray object references to, this should match the `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo).
+* `item_id` is a signed 32-bit integer storing the item as to which this hairspray object references to, this should match the `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo).
 * `hairspray_id` as a single byte, hexadecimal string used to uniquely identify this hairspray. This should only be a value between `0` and `ff`.
 * `color` is a 4 field object, storing the RGBA color of this hairspray. Each RGBA value is 32-bit floating value. These values can go above `1.0`, resulting in emissive properties.
 
