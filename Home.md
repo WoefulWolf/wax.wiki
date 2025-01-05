@@ -26,6 +26,6 @@
 * Enables the adding/modifying/removing of object entity behaviours (allows modders to add behaviours to custom entities or change/remove that of existing game entities).
 * Increases game heap file size limits (beyond that of [Wolf's Limit Break](https://www.nexusmods.com/nierautomata/mods/70), without replacing your executable).
 * Enables adding/modifying of MCD localization texts (allows modders to easily add names and descriptions for their new items).
-* Enables all 3 physics slots on all player character models (2B, 9S & A2).
+* Enables an infinite amount of physics slots on all player character models (2B, 9S & A2).
 * Enables the option to disable LODs on all entities.
 * Fixes interaction points on custom door entities.
