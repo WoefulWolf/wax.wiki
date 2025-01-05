@@ -26,7 +26,7 @@ It is important to know that JSON config files are loaded alphabetically, from t
 ]
 ```
 * `item_name` is a string value, storing the name of the accessory for easy reference, this does not change anything in-game and is only included for conveniently identifying this accessory.
-* `item_id` is an unsigned 32-bit integer storing the item as to which this accessory object references to, this should match the `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo).
+* `item_id` is a signed 32-bit integer storing the item as to which this accessory object references to, this should match the `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo).
 * `accessory_id` is an unsigned 32-bit integer used to uniquely identify this accessory. Keep it unique!
 * `filename` is the filename of the accessory model data to load. This can be `null` if the accessory doesn't have any model data tied to it, for example `item_uq_noGoggles` (Camouflage Goggles) doesn't have any model data, it just has the `HideEyemask` effect.
 * `mesh_names_2b` is an array of string values, containing the names of meshes, from the model data, that should be visible when the accessory is equipped by 2B.
