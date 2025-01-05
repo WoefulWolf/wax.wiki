@@ -15,9 +15,9 @@ It is important to know that JSON config files are loaded alphabetically, from t
 [
   {
     "unique_id": 0,
-    "obj_id": "",
-    "max_num": 0,
     "name": "",
+    "filename": "",
+    "max_num": 0,
     "no_trash": false,
     "die_discard": false,
     "id_type": 0,
@@ -32,7 +32,7 @@ It is important to know that JSON config files are loaded alphabetically, from t
 ]
 ```
 * `unique_id` is a signed 32-bit integer used throughout the game to identify the item, make sure to make it something unique.
-* `obj_id` is a string value, storing the underlying object used for the item. For pretty much all items besides weapons, this should be set to `it0000`.
+* `filename` is a string value, storing the underlying object file used for the item. For pretty much all items besides weapons, this should be set to `it0000`.
 * `max_num` is an unsigned 32-bit integer used to limit the maximum number of this item may be held in the player inventory at any given time.
 * `name` is a string value, storing the item's name, and primarily referenced in [ShopInfo](https://github.com/WoefulWolf/wax/wiki/ShopInfo) files.
 * `no_trash` is a boolean (true/false) value, indicating if the item can be dropped/destroyed by the player.
@@ -62,9 +62,9 @@ Small Recovery:
 ```json
 {
   "unique_id": 0,
-  "obj_id": "it0000",
-  "max_num": 99,
   "name": "item_rec_S",
+  "filename": "it0000",
+  "max_num": 99,
   "no_trash": false,
   "die_discard": false,
   "id_type": 0,
@@ -81,9 +81,9 @@ Lunar Tear:
 ```json
 {
   "unique_id": 992,
-  "obj_id": "it0000",
-  "max_num": 1,
   "name": "item_uq_floralDecoration",
+  "filename": "it0000",
+  "max_num": 1,
   "no_trash": true,
   "die_discard": false,
   "id_type": 0,
