@@ -4,7 +4,7 @@ Modifying existing, base game outfits can be done by modifying the `base.json` c
 
 Modders can isolate their mods by creating new JSON config files in `NieRAutomata/wax/outfits/` which can add new outfits to the game.
 
-It is important to know that JSON config files are loaded alphabetically, from top to bottom. So a single file (or multiple) adding multiple outfits with the same `outfit_id`, will be overwritten in that order. E.g. you have 2 outfit files; `a_outfit.json` & `b_outfit.json`. Both files declare outfits to be added with `outfit_id` 250. Only the last accessory in `b_outfit.json` with that `outfit_id` will be loaded into the game.
+It is important to know that JSON config files are loaded alphabetically, from top to bottom. So a single file (or multiple) adding multiple outfits with the same `outfit_id`, will be overwritten in that order. E.g. you have 2 outfit files; `a_outfit.json` & `b_outfit.json`. Both files declare outfits to be added with `outfit_id` 250. Only the last outfit in `b_outfit.json` with that `outfit_id` will be loaded into the game.
 
 <p align='center'>
   :fire: Outfit files are hot-reloaded for your convenience, changes can be seen immediately in-game. :fire:
