@@ -25,7 +25,6 @@ It is important to know that JSON config files are loaded alphabetically, from t
   }
 ]
 ```
-The fields and values inside the Accessory object contain all the data:
 * `item_name` is a string value, storing the name of the accessory for easy reference, this does not change anything in-game and is only included for conveniently identifying this accessory.
 * `item_id` is an unsigned 32-bit integer storing the item as to which this accessory object references to, this should match the `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo).
 * `accessory_id` is an unsigned 32-bit integer used to uniquely identify this accessory. Keep it unique!
