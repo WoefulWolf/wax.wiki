@@ -33,6 +33,7 @@ It is important to know that JSON config files are loaded alphabetically, from t
 * `messages` is an array of message objects for the specified file, each containing the following data:
   * `event_name` is a string value, which contains the name of the event which will have new messages added or modified. Please find some example `event_name` values below at [Example Event Names](#example-event-names).
   * `locale` is a string value, which contains the 2 letter locale code for which this message will be. The list of locales found in the NieR:Automata engine can be found below at [Locales](#locales).
+  * `font_id` is an unsigned 16-bit integer, referencing the id of the font to be used from `filename`, for most messages in `messcore.mcd` such as item names and descriptions, one can use `36` for the standard `us` locale alphanumeric font used in NieR:Automata.
   * `paragraphs` is an array of paragraphs, which themselves are just arrays containing strings for each line. See the example below:
 
 ```json
@@ -68,6 +69,12 @@ It is important to know that JSON config files are loaded alphabetically, from t
 | kr | **[Unused in Steam Edition]** _but probably Korean_ |
 
 ## Example Event Names
-`CORE_ITEM_NAME_###`: An item's name, replace `###` with the item's `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo).
+### WAX Specific Event Names
+`WAX_ITEM_NAME_###`: The name of an item added using WAX, replace `###` with the item's `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo).
 
-`CORE_ITEM_HELP_###`: An item's description, replace `###` with the item's `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo).
+`WAX_ITEM_HELP_###`: The description of an item added using WAX, replace `###` with the item's `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo).
+
+### General Game Event Names
+`CORE_ITEM_NAME_###`: The name of an item found in the base game, replace `###` with the item's id.
+
+`CORE_ITEM_HELP_###`: The description of an item found in the base game, replace `###` with the item's id.
