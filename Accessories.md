@@ -180,6 +180,22 @@ Same as [ShowPl2BMesh](#showpl2bmesh), but for A2.
 ```
 Same as [HidePl2BMesh](#hidepl2bmesh), but for A2.
 
+### ShowPlA2WigMesh
+```json
+{
+  "ShowPlA2WigMesh": "MeshName"
+}
+```
+Whilst this accessory is equipped, irrespective of currently equipped outfit, the mesh in the A2's wig model data (`pl010e` short hair), matching the specified mesh name string, will be visible.
+
+### HidePlA2WigMesh
+```json
+{
+  "HidePlA2WigMesh": "MeshName"
+}
+```
+Whilst this accessory is equipped, irrespective of currently equipped outfit, the mesh in the A2's wig model data (`pl010e` short hair), matching the specified mesh name string, will be be hidden.
+
 ### ShowPl2BOutfitMesh
 ```json
 {
@@ -189,7 +205,7 @@ Same as [HidePl2BMesh](#hidepl2bmesh), but for A2.
   ]
 }
 ```
-Whilst this accessory is equipped, if the currently equipped outfit's `outfit_id` matches the number specified, the mesh, in the 2B's model data, matching the specified mesh name string, will be visible.
+Whilst this accessory is equipped, if the currently equipped outfit's `outfit_id` matches the number specified, the mesh, in 2B's model data, matching the specified mesh name string, will be visible.
 
 ### HidePl2BOutfitMesh
 ```json
@@ -200,7 +216,7 @@ Whilst this accessory is equipped, if the currently equipped outfit's `outfit_id
   ]
 }
 ```
-Whilst this accessory is equipped, if the currently equipped outfit's `outfit_id` matches the number specified, the mesh, in the 2B's model data, matching the specified mesh name string, will be hidden.
+Whilst this accessory is equipped, if the currently equipped outfit's `outfit_id` matches the number specified, the mesh, in 2B's model data, matching the specified mesh name string, will be hidden.
 
 ### ShowPl9SOutfitMesh
 ```json
@@ -245,3 +261,25 @@ Same as [ShowPl2BOutfitMesh](#showpl2boutfitmesh), but for A2.
 }
 ```
 Same as [HidePl2BOutfitMesh](#hidepl2boutfitmesh), but for A2.
+
+### ShowPlA2WigOutfitMesh
+```json
+{
+  "ShowPlA2WigOutfitMesh": [
+    0,
+    "MeshName"
+  ]
+}
+```
+Whilst this accessory is equipped, if the currently equipped outfit's `outfit_id` matches the number specified, the mesh, in A2's wig model data (`pl010e` short hair), matching the specified mesh name string, will be visible.
+
+### HidePlA2WigOutfitMesh
+```json
+{
+  "HidePlA2WigOutfitMesh": [
+    0,
+    "MeshName"
+  ]
+}
+```
+Whilst this accessory is equipped, if the currently equipped outfit's `outfit_id` matches the number specified, the mesh, in A2's model data (`pl010e` short hair), matching the specified mesh name string, will be hidden.
