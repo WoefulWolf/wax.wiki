@@ -27,7 +27,8 @@ It is important to know that JSON config files are loaded alphabetically, from t
       "non_eyemask_meshes": [],
       "combat_meshes": [],
       "non_combat_meshes": [],
-      "hairspray_meshes": []
+      "hairspray_meshes": [],
+      "effects": []
     }
   ],
   "pl_9s_outfits": [
@@ -46,7 +47,8 @@ It is important to know that JSON config files are loaded alphabetically, from t
       "non_eyemask_meshes": [],
       "combat_meshes": [],
       "non_combat_meshes": [],
-      "hairspray_meshes": []
+      "hairspray_meshes": [],
+      "effects": []
     }
   ],
   "pl_a2_outfits": [
@@ -60,7 +62,8 @@ It is important to know that JSON config files are loaded alphabetically, from t
       "combat_meshes": [],
       "non_combat_meshes": [],
       "wig_meshes": [],
-      "hairspray_meshes": []
+      "hairspray_meshes": [],
+      "effects": []
     }
   ]
 }
@@ -84,6 +87,7 @@ It is important to know that JSON config files are loaded alphabetically, from t
   * `combat_meshes` is an array of string values, containing the names of meshes that are visible when 2B is in combat (e.g. during attacks).
   * `non_combat_meshes` is an array of string values, containing the names of meshes that are visible when 2B is out of combat (e.g. during most normal gameplay).
   * `hairspray_meshes` is an array of string values, containing the names of meshes that are affected by the color changing effect when using hairspray items.
+  * `effects` is an array of either string or object values. These effects are applied to the character when the outfit is equipped, or continuously whilst equipped. Much like the `effects` field of [Accessories](https://github.com/WoefulWolf/wax/wiki/Accessories). For more information on outfit effects, see the [effects list](#effects-list) section below.
 
 * `pl_9s_outfits` is an array of 9S outfit objects, each containing the following data:
   * `item_id` is a signed 32-bit integer storing the item as to which this outfit object references to, this should match the `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo). The only exception is where this value is `null` and the `outfit_id` 0, then this outfit references 9S's base outfit (displayed when no outfit item is equipped).
@@ -101,6 +105,7 @@ It is important to know that JSON config files are loaded alphabetically, from t
   * `combat_meshes` is an array of string values, containing the names of meshes that are visible when 9S is in combat (e.g. during attacks).
   * `non_combat_meshes` is an array of string values, containing the names of meshes that are visible when 9S is out of combat (e.g. during most normal gameplay).
   * `hairspray_meshes` is an array of string values, containing the names of meshes that are affected by the color changing effect when using hairspray items.
+  * `effects` is an array of either string or object values. These effects are applied to the character when the outfit is equipped, or continuously whilst equipped. Much like the `effects` field of [Accessories](https://github.com/WoefulWolf/wax/wiki/Accessories). For more information on outfit effects, see the [effects list](#effects-list) section below.
 
 * `pl_a2_outfits` is an array of A2 outfit objects, each containing the following data:
   * `item_id` is a signed 32-bit integer storing the item as to which this outfit object references to, this should match the `unique_id` of the item found in [ItemInfo](https://github.com/WoefulWolf/wax/wiki/ItemInfo). The only exception is where this value is `null` and the `outfit_id` 0, then this outfit references 9S's base outfit (displayed when no outfit item is equipped).
@@ -113,5 +118,16 @@ It is important to know that JSON config files are loaded alphabetically, from t
   * `non_combat_meshes` is an array of string values, containing the names of meshes that are visible when A2 is out of combat (e.g. during most normal gameplay).
   * `wig_meshes` is an array of string values, containing the names of meshes that are hidden when A2's wig accessory is not equipped (do note, that in the game's code, the concept of the wig is inverted as to what one would normally think. A2's long hair is by default **VISIBLE** but made **HIDDEN** when the wig unequipped).
   * `hairspray_meshes` is an array of string values, containing the names of meshes that are affected by the color changing effect when using hairspray items.
+  * `effects` is an array of either string or object values. These effects are applied to the character when the outfit is equipped, or continuously whilst equipped. Much like the `effects` field of [Accessories](https://github.com/WoefulWolf/wax/wiki/Accessories). For more information on outfit effects, see the [effects list](#effects-list) section below.
 
 **I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/outfits/` for an example config of every outfit in the game.**
+
+## Effects List
+
+### UseHairSpray
+```json
+{
+  "UseHairSpray": 0
+}
+```
+When this outfit is equipped, it emulates the player "using" a hairspray item with the matching `hairspray_id` value specified. See [Hairsprays](https://github.com/WoefulWolf/wax/wiki/Hairsprays).
