@@ -60,7 +60,7 @@ Whilst this accessory is equipped by A2, it displays her long hair.
 ```json
 "Taunt"
 ```
-Whilst this accessory is equipped, all enemies are taunted (as if through A2 taunt or Pod light spam). Affected by taunt plugin chips.
+Whilst this accessory is equipped, all enemies are taunted (as if through A2 taunt or Pod light spam). Affected by taunt plugin chips' multipliers.
 
 ### HackingLevelIncrease
 ```json
