@@ -56,6 +56,12 @@ Whilst this accessory is equipped, the player does not gain any experience.
 ```
 Whilst this accessory is equipped by A2, it displays her long hair.
 
+### Taunt
+```json
+"Taunt"
+```
+Whilst this accessory is equipped, all enemies are taunted (as if through A2 taunt or Pod light spam). Affected by taunt plugin chips.
+
 ### HackingLevelIncrease
 ```json
 {
