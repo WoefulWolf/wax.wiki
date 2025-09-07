@@ -1,10 +1,8 @@
 WAX allows modders to add new items to the game.
 
-A starting template config file for adding a new item can be found in `NieRAutomata/wax/item_info/template/` as `template.json`.
+A starting template config file for adding a new item can be found in `NieRAutomata/wax/mods/!base/item_info/template/` as `template.json`.
 
-Modders can add multiple new items using a single JSON file, or have multiple.
-
-It is important to know that JSON config files are loaded alphabetically, from top to bottom. So a single file (or multiple) adding multiple items with the same `unique_id`, will be overwritten in that order. E.g. you have 2 item files; `a_item.json` & `b_item.json`. Both files declare an items to be added with `unique_id` 969. Only the last item in `b_item.json` with that `unique_id` will be loaded into the game.
+Modders can add multiple new items using a single JSON file, or have multiple inside, their own mod directory, located in `NieRAutomata/wax/mods/<your_mod>/item_info/`.
 
 <p align='center'>
   :no_entry_sign: Currently, WAX only supports items of id_type: 0 :no_entry_sign:
