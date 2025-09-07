@@ -4,6 +4,8 @@ Behaviors can be viewed as any functionality of an entity. Without a behavior, a
 
 Modifying existing, base game model entity behaviours can be done by modifying the `base.json` config file in `NieRAutomata/wax/mods/!base/behaviors/`.
 
+Modders can isolate their mods by creating new JSON config files in `NieRAutomata/wax/mods/<your_mod>/behaviors/` to add behaviours to their mod's model entities, or to overwrite other's existing behaviours.
+
 (Note: Wildcard `filename`s will always be loaded at the very end, with lowest priority. Read further to understand more.).
 
 <p align='center'>
