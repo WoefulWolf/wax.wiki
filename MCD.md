@@ -1,8 +1,8 @@
 WAX allows modders to add or modify MCD localization strings in the game.
 
-A starting template config file for adding a new MCD message can be found in `NieRAutomata/wax/mcd/template/` as `template.json`.
+A starting template config file for adding a new MCD message can be found in `NieRAutomata/wax/mods/!base/mcd/template/` as `template.json`.
 
-It is important to know that JSON config files are loaded alphabetically, from top to bottom. So a single file (or multiple) adding multiple MCD messages with the same `event_name` (in the same `filename` and `locale`), will be overwritten in that order. E.g. you have 2 item files; `a_mcd.json` & `b_mcd.json`. Both files declare a message to be added to `messcore.mcd` with `event_name` `CORE_ITEM_NAME_445`. Only the last message in `b_mcd.json` with that `event_name` will be loaded into the game.
+Modders can isolate their mods by creating new JSON config files in `NieRAutomata/wax/mods/<your_mod>/mcd/` which can add new MCD messages to the game, or overwrite existing.
 
 ## MCD JSON Format
 ```json
