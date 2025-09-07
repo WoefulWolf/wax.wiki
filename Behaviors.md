@@ -2,11 +2,9 @@ WAX allows modders to add/remove or modify model entity behaviors.
 
 Behaviors can be viewed as any functionality of an entity. Without a behavior, a model entity will just be a static prop.
 
-Modifying existing, base game model entity behaviours can be done by modifying the `base.json` config file in `NieRAutomata/wax/behaviors/`.
+Modifying existing, base game model entity behaviours can be done by modifying the `base.json` config file in `NieRAutomata/wax/mods/!base/behaviors/`.
 
-Modders can isolate their mods by creating new JSON config files in `NieRAutomata/wax/behaviors/` to add behaviours to their mod's model entities, or to overwrite other's existing behaviours.
-
-It is important to know that JSON config files are loaded alphabetically, from top to bottom. So a single file (or multiple) adding multiple behaviors with the same `object_id`, will be overwritten in that order. E.g. you have 2 behavior files; `a_behavior.json` & `b_behavior.json`. Both files declare behaviors to be added to `filename` `bg0610`. Only the last behavior in `b_behavior.json` with that `object_id` will be loaded into the game. (Note: Wildcard `filename`s will always be loaded at the very end, with lowest priority. Read further to understand more.).
+(Note: Wildcard `filename`s will always be loaded at the very end, with lowest priority. Read further to understand more.).
 
 <p align='center'>
   :fire: Behaviour files are hot-reloaded for your convenience, however changes can only be seen after entities are reloaded, which in most instances requires reloading a save or returning to the main menu. :fire:
