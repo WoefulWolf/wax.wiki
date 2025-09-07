@@ -1,10 +1,8 @@
 WAX allows modders to add/remove or modify hairspray items and their colors.
 
-Modifying existing, base game hairsprays can be done by modifying the `base.json` config file in `NieRAutomata/wax/hairsprays/`.
+Modifying existing, base game hairsprays can be done by modifying the `base.json` config file in `NieRAutomata/wax/mods/!base/hairsprays/`.
 
-Modders can isolate their mods by creating new JSON config files in `NieRAutomata/wax/hairsprays/` which can add new hairsprays to the game.
-
-It is important to know that JSON config files are loaded alphabetically, from top to bottom. So a single file (or multiple) adding multiple hairsprays with the same `hairspray_id`, will be overwritten in that order. E.g. you have 2 hairspray files; `a_hairspray.json` & `b_hairspray.json`. Both files declare hairsprays to be added with `hairspray_id` `1f`. Only the last hairspray in `b_hairspray.json` with that `hairspray_id` will be loaded into the game.
+Modders can isolate their mods by creating new JSON config files in `NieRAutomata/wax/mods/<your_mod>/hairsprays/` which can add new hairsprays to the game.
 
 <p align='center'>
   :fire: Hairspray files are hot-reloaded for your convenience, changes can be seen immediately in-game. :fire:
