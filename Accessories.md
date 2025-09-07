@@ -1,10 +1,8 @@
 WAX allows modders to add/remove or modify accessories items, their effects and visible meshes for each character. WAX also allows players to equip multiple accessories at the same time!
 
-Modifying existing, base game accessories can be done by modifying the `base.json` config file in `NieRAutomata/wax/accessories/`.
+Modifying existing, base game accessories can be done by modifying the `base.json` config file in `NieRAutomata/wax/mods/!base/accessories/`.
 
-Modders can isolate their mods by creating new JSON config files in `NieRAutomata/wax/accessories/` which can add new accessories to the game.
-
-It is important to know that JSON config files are loaded alphabetically, from top to bottom. So a single file (or multiple) adding multiple accessories with the same `accessory_id`, will be overwritten in that order. E.g. you have 2 accessory files; `a_accessory.json` & `b_accessory.json`. Both files declare accessories to be added with `accessory_id` `250`. Only the last accessory in `b_accessory.json` with that `accessory_id` will be loaded into the game.
+Modders can isolate their mods by creating new JSON config files in `NieRAutomata/wax/mods/<your_mod>/accessories/` which can add new accessories to the game.
 
 <p align='center'>
   :fire: Accessory files are hot-reloaded for your convenience, visual changes can be seen by re-equipping the accessory. Effects are applied immediately. :fire:
