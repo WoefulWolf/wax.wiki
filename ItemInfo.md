@@ -5,7 +5,7 @@ A starting template config file for adding a new item can be found in `NieRAutom
 Modders can add multiple new items using a single JSON file, or have multiple inside, their own mod directory, located in `NieRAutomata/wax/mods/<your_mod>/item_info/`.
 
 <p align='center'>
-  :no_entry_sign: Currently, WAX only supports items of id_type: 0 :no_entry_sign:
+  :no_entry_sign: Currently, WAX only supports items of id_type: 0. Others can have issues. :no_entry_sign:
 </p>
 
 ## ItemInfo JSON Format
