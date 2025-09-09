@@ -118,7 +118,7 @@ Modders can isolate their mods by creating new JSON config files in `NieRAutomat
   * `hairspray_meshes` is an array of string values, containing the names of meshes that are affected by the color changing effect when using hairspray items.
   * `effects` is an array of either string or object values. These effects are applied to the character when the outfit is equipped, or continuously whilst equipped. Much like the `effects` field of [Accessories](https://github.com/WoefulWolf/wax/wiki/Accessories). For more information on outfit effects, see the [effects list](#effects-list) section below.
 
-**I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/outfits/` for an example config of every outfit in the game.**
+**I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/mods/!base/outfits/` for an example config of every outfit in the vanilla game.**
 
 ## Effects List
 
