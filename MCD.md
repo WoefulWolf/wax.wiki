@@ -67,6 +67,7 @@ Modders can isolate their mods by creating new JSON config files in `NieRAutomat
 | cn | **[Unused in Steam Edition]** _but probably Chinese (Simplified)_ |
 | tw | **[Unused in Steam Edition]** _but probably Chinese (Traditional)_ |
 | kr | **[Unused in Steam Edition]** _but probably Korean_ |
+| *  | Wildcard! Matches all languages without their own specific localization |
 
 ## Example Event Names
 ### WAX Specific Event Names
