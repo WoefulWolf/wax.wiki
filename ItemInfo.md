@@ -29,7 +29,7 @@ Modders can add multiple new items using a single JSON file, or have multiple in
   }
 ]
 ```
-* `unique_id` is a signed 32-bit integer used throughout the game to identify the item, make sure to make it something unique.
+* `unique_id` is a signed 32-bit integer used throughout the game to identify the item, make sure to make it something unique. For avoid any possible conflicts with base game items, I recommend make this at least 5 digits.
 * `filename` is a string value, storing the underlying object file used for the item. For pretty much all items besides weapons, this should be set to `it0000`.
 * `max_num` is an unsigned 32-bit integer used to limit the maximum number of this item may be held in the player inventory at any given time.
 * `name` is a string value, storing the item's name, and primarily referenced in [ShopInfo](https://github.com/WoefulWolf/wax/wiki/ShopInfo) files.
