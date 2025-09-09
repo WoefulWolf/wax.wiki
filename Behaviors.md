@@ -26,7 +26,7 @@ Modders can isolate their mods by creating new JSON config files in `NieRAutomat
 * `behavior` is a string, selecting the behavior for the given model entity matching this object. It has to match an existing behavior from the [behaviors list](#behaviors-list).
 * `group_id` is a signed 32-bit integer, which current use isn't exactly known. For most cases I recommend just copying the `group_id` of another model entity with the same behavior in `base.json`.
 
-**I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/behaviors/` for an example config of every model entity behavior in the game.**
+**I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/mods/!base/behaviors/` for an example config of every model entity behavior in the game.**
 
 ## Behaviors List
 ```
