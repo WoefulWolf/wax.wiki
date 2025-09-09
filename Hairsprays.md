@@ -29,4 +29,4 @@ Modders can isolate their mods by creating new JSON config files in `NieRAutomat
 * `hairspray_id` as a single byte, hexadecimal string used to uniquely identify this hairspray. This should only be a value between `0` and `ff`.
 * `color` is a 4 field object, storing the RGBA color of this hairspray. Each RGBA value is 32-bit floating value. These values can go above `1.0`, resulting in emissive properties.
 
-**I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/hairsprays/` for an example config of every hairspray in the game.**
+**I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/mods/!base/hairsprays/` for an example config of every hairspray in the game.**
