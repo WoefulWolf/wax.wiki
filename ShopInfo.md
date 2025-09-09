@@ -53,4 +53,4 @@ For example an array containing the strings of
 will result in a shop selling Small, Medium and Large Recoveries during state 0.
 
 
-**I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/shop_info/` for an example config of every shop in the game.**
+**I highly recommend modders to take a look at the `base.json` config file in `NieRAutomata/wax/mods/!base/shop_info/` for an example config of every shop in the game.**
