@@ -1,5 +1,8 @@
 WAX allows modders to inject DDS texture files into their game, replacing originals. These texture files follow the same hash name based injection scheme as SpecialK, making previous SpecialK-only texture mods compatible.
 
+Be aware, WAX's texture injection conflicts with SpecialK, preventing the game from launching. If you wish to use SpecialK with WAX, you need to disable texture injection.
+This can be done by setting `patch_textures` to `false` in `NieRAutomata/wax/config.json`.
+
 Modders can isolate their textures by adding their files in `NieRAutomata/wax/mods/<your_mod>/textures/`
 Any structure of sub-directories in the `textures` directory is also permitted, to allow for better possible organization.
 
