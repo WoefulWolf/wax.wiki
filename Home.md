@@ -27,5 +27,6 @@
 * Increases game heap file size limits (beyond that of [Wolf's Limit Break](https://www.nexusmods.com/nierautomata/mods/70), without replacing your executable).
 * Enables adding/modifying of MCD localization texts (allows modders to easily add names and descriptions for their new items).
 * Enables an infinite amount of physics slots on all player character models (2B, 9S & A2).
+* Allows texture injection (compatible with SpecialK texture mods).
 * Enables the option to disable LODs on all entities.
 * Fixes interaction points on custom door entities.
