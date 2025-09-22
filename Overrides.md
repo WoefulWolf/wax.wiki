@@ -7,7 +7,7 @@ Currently, the only supported file types are `.mcd`, `.tmd`, `.bxm` and `.bin`, 
 ## Useful Notes On Specific Overrides
 ### BXM
 Currently, the only BXM files that has overriding implemented, are physics BXM files (`####_clh.bxm`, `####_clp.bxm` or `####_clw.bxm`).
-Additionally, physics BXM override files for currently loaded player characters are hot-reloaded instantly; this mean you can modify the physics files of your character mod live, and see the changes every time the BXM is saved (Be sure to enable "Inactive Play" in game settings so hot-reloading can happen even if the game window isn't focussed).
+Additionally, physics BXM override files for currently loaded player characters are hot-reloaded instantly; this means you can modify the physics files of your character live, and see the changes every time the BXM is saved (Be sure to enable "Inactive Play" in game settings so hot-reloading can happen even if the game window isn't focussed).
 
 ### BIN
 Currently, the only BXM files that has overriding implemented, are BIN Ruby script files (`####_scp.bin`).
