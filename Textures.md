@@ -9,4 +9,4 @@ The `<path>` parameter can either be the path to a single DDS file, or it can be
 
 _Tip: You can drag-and-drop files/directories from File Explorer into the console window to automatically paste their path. So simply type `hash_dds `, drag-and-drop your file/directory into the console window, and press enter._
 
-_Common Pitfall: Make sure to get the hash of the **original, unmodified** DDS file from the game or mod you want to replace, not the hash of the DDS file you want to **replace with**._
+_Common Pitfall: Make sure to get the hash of the **original, unmodified** DDS file from the game or mod you want to replace, **not** the hash of the DDS file you want to **replace with**._
